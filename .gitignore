@@ -1,0 +1,24 @@
+# Build files
+build/
+.pio/
+*.elf
+*.bin
+*.hex
+*.map
+
+# Private NFC records
+*.rfid
+*.nfc
+*.dump
+*.log
+*.raw
+
+# KiCad
+*-backups/
+*.kicad_prl
+*.lck
+
+# Local files
+.DS_Store
+Thumbs.db
+.env
