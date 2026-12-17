@@ -1,0 +1,12 @@
+UPGRADE NFC - Joystick voltage divider model
+* 10k potentiometers assumed; actual resistance not measured.
+V1 vcc 0 3.3
+.param pos=0.5
+RXT vcc x {1+9998*(1-pos)}
+RXB x 0 {1+9998*pos}
+RYT vcc y 5k
+RYB y 0 5k
+* Y centered; X stepped from 0 to 100 percent.
+.step param pos 0 1 0.1
+.op
+.end

@@ -1,0 +1,12 @@
+UPGRADE NFC - White LED indicator (estimated diode model)
+* R measured: 178.5 ohm. LED model illustrative, not a measured device.
+V1 vcc 0 3.3
+R1 vcc led 178.5
+D1 led 0 DWHITE
+.model DWHITE D(Is=1e-25 N=2.25 Rs=8)
+.dc V1 0 3.3 0.01
+.meas DC I_LED FIND I(R1) AT=3.3
+.meas DC V_LED FIND V(led) AT=3.3
+.meas DC P_LED FIND V(led)*I(R1) AT=3.3
+.meas DC P_R FIND V(vcc,led)*I(R1) AT=3.3
+.end

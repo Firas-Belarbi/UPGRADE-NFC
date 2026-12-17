@@ -1,0 +1,9 @@
+UPGRADE NFC - External 3.3V load equivalent
+* Equivalent current loads based on earlier external-rail measurements.
+* Not a functional model of ESP32, NFC or display. LED excluded.
+V1 vcc 0 3.3
+.param load=0.05
+Iload vcc 0 {load}
+.step param load list 0.04 0.05 0.09 0.10 0.11 0.13 0.14
+.op
+.end
